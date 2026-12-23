@@ -203,7 +203,87 @@ const housing: Project = {
   ],
 }
 
-export const projectCatalog = [warehouse, housing]
+const sillage: Project = {
+  slug: 'sillage-perfume-store',
+  title: 'Sillage — Perfume Store',
+  category: 'E-commerce / Frontend Development',
+  status: 'Live Demo',
+  demoUrl: 'https://sillage-perfumes-e9d.pages.dev',
+  published: true,
+  summary:
+    'A bilingual perfume store with size-based pricing, a shopping bag, checkout, order tracking and a merchant dashboard.',
+  technologies: ['React', 'TypeScript', 'Tailwind CSS', 'React Router', 'Zod', 'Motion'],
+  sharePreview: true,
+  preview: {
+    src: 'images/sillage/product.webp',
+    width: 1440,
+    height: 970,
+    title: 'Product page',
+    alt: 'Fig Shade perfume bottle beside size options, price and add-to-bag button.',
+    caption: 'Choose a bottle size to see its price and availability.',
+  },
+  sections: [
+    {
+      heading: 'Shopping in two languages',
+      paragraphs: [
+        'I wanted to make a perfume shop that works in Arabic and English, without treating Arabic as an afterthought. The layout changes direction with the language, while prices and product sizes stay easy to read.',
+        'Visitors can search by fragrance or scent note, filter the catalog and select a bottle size. Each size has its own price and stock level.',
+      ],
+      gallery: {
+        label: 'Demo catalog',
+        steps: [
+          {
+            src: 'images/sillage/catalog.webp',
+            width: 1440,
+            height: 970,
+            title: 'Catalog and filters',
+            alt: 'English catalog with fragrance family dropdown, price filters and perfume cards.',
+            caption:
+              'Search by fragrance name or narrow the catalog by scent family, collection and price.',
+          },
+          {
+            src: 'images/sillage/mobile.webp',
+            width: 390,
+            height: 626,
+            title: 'Arabic mobile homepage',
+            alt: 'Arabic mobile homepage with a large amber perfume photograph and shopping button.',
+            caption:
+              'The homepage campaign changes automatically; the layout adapts to smaller screens.',
+          },
+        ],
+      },
+    },
+    {
+      heading: 'From bag to order',
+      paragraphs: [
+        'The checkout checks the customer fields and available stock before creating a local order. The confirmation shows a reference and prepares a WhatsApp message for the customer to review.',
+        'A merchant can open the dashboard to change prices, edit product sizes and update the order status. The demo reserves stock when an order is placed and releases it when an order is cancelled.',
+      ],
+      gallery: {
+        label: 'Merchant demo',
+        steps: [
+          {
+            src: 'images/sillage/admin.webp',
+            width: 390,
+            height: 844,
+            title: 'Mobile merchant dashboard',
+            alt: 'Arabic merchant dashboard showing tabs and a list of perfume products with edit and archive links.',
+            caption: 'Edit the sample catalog, sizes and stock on a phone.',
+          },
+        ],
+      },
+    },
+    {
+      heading: 'What the demo does not do',
+      paragraphs: [
+        'The catalog, orders and settings are stored in the browser. There is no server database, merchant login, real payment processing or automatic WhatsApp delivery. Use sample information when trying checkout.',
+        'For a real shop, I would move orders and inventory to an authenticated API and database so customers and staff can work from different devices.',
+      ],
+    },
+  ],
+}
+
+export const projectCatalog = [warehouse, housing, sillage]
 export const projects = projectCatalog.filter((project) => project.published)
 
 export const projectPath = (project: Project) => `work/${project.slug}/`

@@ -1,6 +1,6 @@
 # Hamzeh Alzerky
 
-[Live portfolio](https://hamzeh-alzerky.onrender.com/) · [Warehouse Management System](https://hamzeh-alzerky.onrender.com/work/warehouse-management-system/) · [Housing Cooperative Website](https://hamzeh-alzerky.onrender.com/work/housing-cooperative/)
+[Live portfolio](https://hamzeh-alzerky.onrender.com/) · [Warehouse Management System](https://hamzeh-alzerky.onrender.com/work/warehouse-management-system/) · [Housing Cooperative Website](https://hamzeh-alzerky.onrender.com/work/housing-cooperative/) · [Sillage Perfume Store](https://hamzeh-alzerky.onrender.com/work/sillage-perfume-store/)
 
 A personal portfolio with warehouse management and housing cooperative case studies. React renders each page to HTML at build time. Vite bundles Tailwind CSS and local fonts. The site uses native links and static hosting, with no analytics. The hero plots elevation samples from the Damascus area. Move over the ridgeline or touch it to inspect the approximate elevation and reveal a strip of binary digits derived from the terrain. The plot is an illustration with exaggerated vertical scale.
 
